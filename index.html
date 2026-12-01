@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compassionate in-home senior care from Nuestra Pueblo Care. Contact us to schedule a free consultation.">
+  <meta name="theme-color" content="#183c3a">
+  <title>Nuestra Pueblo Care | Compassionate Home Care</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20302e;
+      --muted: #596966;
+      --green: #183c3a;
+      --green-light: #285d56;
+      --mint: #e8f1eb;
+      --cream: #fbf8f1;
+      --gold: #e8bd67;
+      --white: #fff;
+      --line: #dce5df;
+      --shadow: 0 18px 50px rgba(24, 60, 58, .10);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font: 16px/1.65 Arial, Helvetica, sans-serif;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      color: var(--white);
+      background: var(--green);
+      font-size: .88rem;
+    }
+
+    .topbar-inner {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 24px;
+    }
+
+    .topbar a {
+      text-decoration: none;
+    }
+
+    .topbar a:hover,
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 5;
+      top: 0;
+      background: rgba(255, 255, 255, .96);
+      border-bottom: 1px solid rgba(220, 229, 223, .8);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 26px;
+    }
+
+    .brand {
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      line-height: 1.1;
+      text-decoration: none;
+    }
+
+    .brand span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font: 500 .65rem/1.3 Arial, Helvetica, sans-serif;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--ink);
+      font-size: .92rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--green-light);
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 49px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #252319;
+      font: inherit;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #f0cb7b;
+      box-shadow: 0 8px 20px rgba(36, 34, 20, .14);
+    }
+
+    .button-dark {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .button-dark:hover {
+      background: var(--green-light);
+    }
+
+    .hero {
+      position: relative;
+      display: flex;
+      min-height: 610px;
+      align-items: center;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(17, 47, 45, .91) 0%, rgba(17, 47, 45, .78) 46%, rgba(17, 47, 45, .2) 100%),
+        url("https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=2000&q=85") center 43% / cover;
+      color: var(--white);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      padding-block: 82px;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    blockquote {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    h1 {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 500;
+      letter-spacing: -.04em;
+      line-height: 1.05;
+    }
+
+    .hero-tagline {
+      margin: 18px 0 10px;
+      color: #f4d995;
+      font-size: clamp(1.05rem, 2vw, 1.3rem);
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+
+    .hero-copy {
+      max-width: 600px;
+      margin: 0 0 25px;
+      color: rgba(255, 255, 255, .9);
+      font-size: 1.1rem;
+    }
+
+    .hero-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 20px;
+      max-width: 640px;
+      margin: 0 0 30px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero-list li::before {
+      margin-right: 9px;
+      color: var(--gold);
+      content: "✓";
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+    }
+
+    .hero-phone {
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .hero-phone:hover {
+      text-decoration: underline;
+    }
+
+    .trust-strip {
+      position: relative;
+      z-index: 2;
+      margin-top: -1px;
+      background: var(--cream);
+    }
+
+    .trust-items {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding-block: 23px;
+      text-align: center;
+    }
+
+    .trust-item {
+      padding: 0 14px;
+      color: var(--green);
+      font-size: .93rem;
+      font-weight: 700;
+    }
+
+    .trust-item + .trust-item {
+      border-left: 1px solid var(--line);
+    }
+
+    section {
+      padding-block: 88px;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--green-light);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--green);
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      font-weight: 500;
+      letter-spacing: -.03em;
+      line-height: 1.15;
+    }
+
+    .section-heading > p:last-child {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      min-height: 215px;
+      padding: 27px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 6px 22px rgba(24, 60, 58, .04);
+    }
+
+    .service-icon {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 18px;
+      place-items: center;
+      border-radius: 15px;
+      background: var(--mint);
+      color: var(--green);
+      font-size: 1.35rem;
+    }
+
+    .service-card h3 {
+      margin: 0 0 8px;
+      color: var(--green);
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    .service-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .96rem;
+    }
+
+    .why-section {
+      background: var(--cream);
+    }
+
+    .why-layout {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      align-items: center;
+      gap: 70px;
+    }
+
+    .why-copy .eyebrow {
+      color: var(--green-light);
+    }
+
+    .why-copy h2 {
+      margin-bottom: 18px;
+    }
+
+    .why-copy > p {
+      margin: 0 0 24px;
+      color: var(--muted);
+    }
+
+    .check-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px 20px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 27px;
+      font-weight: 600;
+    }
+
+    .check-list li::before {
+      position: absolute;
+      left: 0;
+      color: var(--green-light);
+      content: "✓";
+      font-weight: 700;
+    }
+
+    .why-visual {
+      position: relative;
+      min-height: 390px;
+      border-radius: 28px;
+      background:
+        linear-gradient(0deg, rgba(24, 60, 58, .2), transparent 55%),
+        url("https://images.unsplash.com/photo-1559234938-b60fff04894d?auto=format&fit=crop&w=1100&q=85") center / cover;
+      box-shadow: var(--shadow);
+    }
+
+    .visual-note {
+      position: absolute;
+      right: -18px;
+      bottom: 24px;
+      max-width: 235px;
+      padding: 18px 21px;
+      border-radius: 16px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.18rem;
+      line-height: 1.35;
+    }
+
+    .consultation-section {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .consultation-section .section-heading h2 {
+      color: var(--white);
+    }
+
+    .consultation-section .section-heading .eyebrow {
+      color: var(--gold);
+    }
+
+    .consultation-section .section-heading > p:last-child {
+      color: rgba(255, 255, 255, .76);
+    }
+
+    .consultation-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      align-items: start;
+      gap: 56px;
+    }
+
+    .process {
+      padding-top: 10px;
+    }
+
+    .process h3 {
+      margin: 0 0 25px;
+      color: var(--gold);
+      font-size: 1.65rem;
+      font-weight: 500;
+    }
+
+    .process-step {
+      position: relative;
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 16px;
+      padding-bottom: 25px;
+    }
+
+    .process-step:not(:last-child)::after {
+      position: absolute;
+      top: 44px;
+      bottom: 4px;
+      left: 21px;
+      width: 1px;
+      background: rgba(255, 255, 255, .25);
+      content: "";
+    }
+
+    .step-number {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .5);
+      border-radius: 50%;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .process-step h4 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+    }
+
+    .process-step p {
+      margin: 0;
+      color: rgba(255, 255, 255, .74);
+      font-size: .94rem;
+    }
+
+    .form-card {
+      padding: clamp(23px, 4vw, 38px);
+      border-radius: 22px;
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: 0 22px 65px rgba(0, 0, 0, .18);
+    }
+
+    .form-card h3 {
+      margin: 0 0 5px;
+      color: var(--green);
+      font-size: 1.8rem;
+      font-weight: 500;
+    }
+
+    .form-intro {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label,
+    legend {
+      color: var(--ink);
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .required {
+      color: #a13d34;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 13px;
+      border: 1px solid #cbd7d1;
+      border-radius: 9px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-size: .95rem;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #7a8985;
+      opacity: 1;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    fieldset {
+      min-width: 0;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    fieldset legend {
+      margin-bottom: 10px;
+    }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 14px;
+    }
+
+    .choice {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 400;
+      line-height: 1.4;
+      cursor: pointer;
+    }
+
+    .choice input {
+      width: 17px;
+      min-width: 17px;
+      height: 17px;
+      min-height: 17px;
+      margin: 2px 0 0;
+      accent-color: var(--green-light);
+    }
+
+    .privacy-note {
+      margin: 14px 0 18px;
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.5;
+    }
+
+    .submit-button {
+      width: 100%;
+    }
+
+    .form-status {
+      margin: 14px 0 0;
+      color: var(--green);
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .testimonials {
+      background: var(--cream);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .testimonial {
+      margin: 0;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+
+    .stars {
+      margin: 0 0 15px;
+      color: #bd8a2c;
+      letter-spacing: .15em;
+    }
+
+    blockquote {
+      margin: 0;
+      color: var(--green);
+      font-size: 1.3rem;
+      line-height: 1.5;
+    }
+
+    .service-area {
+      padding-block: 68px;
+      text-align: center;
+    }
+
+    .service-area h2 {
+      margin-bottom: 10px;
+      font-size: 2.3rem;
+    }
+
+    .service-area p {
+      margin: 0 auto 22px;
+      color: var(--muted);
+    }
+
+    .contact-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      margin-bottom: 24px;
+      font-weight: 700;
+    }
+
+    .contact-links a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      padding-block: 35px;
+      background: #122e2c;
+      color: rgba(255, 255, 255, .82);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      color: var(--white);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .footer p {
+      margin: 4px 0 0;
+      font-size: .86rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: .9rem;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .copyright {
+      margin-top: 24px !important;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, .15);
+      color: rgba(255, 255, 255, .65);
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 16px;
+      }
+
+      .nav-links li:nth-child(2) {
+        display: none;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .why-layout {
+        gap: 40px;
+      }
+
+      .consultation-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .process {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 22px;
+      }
+
+      .process h3 {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 650px) {
+      html {
+        scroll-padding-top: 70px;
+      }
+
+      .container {
+        width: min(100% - 32px, 1120px);
+      }
+
+      .topbar-inner {
+        justify-content: center;
+        gap: 14px;
+        font-size: .8rem;
+      }
+
+      .nav {
+        min-height: 68px;
+        gap: 12px;
+      }
+
+      .brand {
+        font-size: 1.08rem;
+      }
+
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links li:nth-child(1),
+      .nav-links li:nth-child(2) {
+        display: none;
+      }
+
+      .nav-links .button {
+        min-height: 42px;
+        padding: 9px 14px;
+        font-size: .82rem;
+      }
+
+      .hero {
+        min-height: 650px;
+        background-position: 58% center;
+      }
+
+      .hero-content {
+        padding-block: 66px;
+      }
+
+      .hero-copy {
+        font-size: 1rem;
+      }
+
+      .hero-list {
+        grid-template-columns: 1fr;
+        gap: 5px;
+      }
+
+      .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .trust-items {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px 0;
+        padding-block: 18px;
+      }
+
+      .trust-item:nth-child(3) {
+        border-left: 0;
+      }
+
+      section {
+        padding-block: 65px;
+      }
+
+      .section-heading {
+        margin-bottom: 32px;
+      }
+
+      .service-grid,
+      .testimonial-grid,
+      .why-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: 0;
+      }
+
+      .why-layout {
+        gap: 28px;
+      }
+
+      .check-list {
+        grid-template-columns: 1fr;
+      }
+
+      .why-visual {
+        min-height: 310px;
+      }
+
+      .visual-note {
+        right: 12px;
+        bottom: 12px;
+      }
+
+      .process {
+        grid-template-columns: 1fr;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-group.full {
+        grid-column: auto;
+      }
+
+      .choice-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonial {
+        padding: 24px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a href="tel:+15206456648">Call us: 520-645-6648</a>
+      <a href="mailto:pueblocare@protonmail.com">pueblocare@protonmail.com</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        Nuestra Pueblo Care
+        <span>Your Community. Your Home. Your Care.</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a class="button" href="#consultation">Request a Consultation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">Care that feels close to home</p>
+        <h1>Compassionate care. Right at home.</h1>
+        <p class="hero-tagline">Your Community. Your Home. Your Care.</p>
+        <p class="hero-copy">Helping seniors remain safe, independent, and comfortable in the place they love most.</p>
+        <ul class="hero-list" aria-label="Care highlights">
+          <li>Certified professional nurses</li>
+          <li>Medication support</li>
+          <li>Personal care assistance</li>
+          <li>Health and welfare checks</li>
+          <li>Companion care</li>
+          <li>Respite care</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="button" href="#consultation">Schedule your free consultation</a>
+          <a class="hero-phone" href="tel:+15206456648">Call 520-645-6648</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip" aria-label="Care commitments">
+      <div class="container trust-items">
+        <div class="trust-item">Personalized support</div>
+        <div class="trust-item">Care with dignity</div>
+        <div class="trust-item">Flexible scheduling</div>
+        <div class="trust-item">Family peace of mind</div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Support for everyday living</p>
+          <h2>Care tailored to your family</h2>
+          <p>From a helping hand around the home to meaningful companionship, we work with you to understand what support feels right.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">♡</div>
+            <h3>Personal Care</h3>
+            <p>Respectful assistance with bathing, dressing, personal hygiene, mobility, and daily routines.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">＋</div>
+            <h3>Medication & Wellness</h3>
+            <p>Medication reminders and administration, wellness visits, health monitoring, and support with daily wellbeing.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">☼</div>
+            <h3>Companion Care</h3>
+            <p>Friendly visits, conversation, social activities, walks, and help staying connected with family.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">⌂</div>
+            <h3>Homemaker Services</h3>
+            <p>Meal preparation, laundry, light housekeeping, grocery shopping, and everyday organization.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">↗</div>
+            <h3>Transportation</h3>
+            <p>Help getting to appointments, picking up prescriptions, running errands, and community activities.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">✳</div>
+            <h3>Specialized & Respite Care</h3>
+            <p>Dementia and Alzheimer’s support, recovery care, wellness monitoring, and family caregiver respite.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section" id="why-us">
+      <div class="container why-layout">
+        <div class="why-copy">
+          <p class="eyebrow">Care you can feel good about</p>
+          <h2>Compassionate care you can trust</h2>
+          <p>At Nuestra Pueblo Care, we believe every senior deserves quality care, dignity, and independence. Our dedicated team provides personalized support shaped around each client’s needs and preferences.</p>
+          <ul class="check-list">
+            <li>Bathing and personal hygiene</li>
+            <li>Medication management</li>
+            <li>Wellness monitoring</li>
+            <li>Meal preparation</li>
+            <li>Light housekeeping</li>
+            <li>Companionship</li>
+            <li>Transportation assistance</li>
+            <li>Dementia and Alzheimer’s support</li>
+          </ul>
+        </div>
+        <div class="why-visual" role="img" aria-label="Caregiver spending time with an older adult">
+          <div class="visual-note">Care that honors the person, not just the task.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="consultation-section" id="consultation">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A helpful first conversation</p>
+          <h2>Let’s create a personalized care plan</h2>
+          <p>Your free consultation is a chance to share what matters, explore possible support, and get your questions answered.</p>
+        </div>
+        <div class="consultation-grid">
+          <div class="process">
+            <h3>How it works</h3>
+            <div class="process-step">
+              <div class="step-number">1</div>
+              <div>
+                <h4>Contact us</h4>
+                <p>Call or use the request form to tell us how to reach you.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">2</div>
+              <div>
+                <h4>Free assessment</h4>
+                <p>We’ll discuss your needs and arrange an in-home evaluation if appropriate.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">3</div>
+              <div>
+                <h4>Personalized care plan</h4>
+                <p>We’ll talk through options and a recommendation tailored to your family.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">4</div>
+              <div>
+                <h4>Begin care</h4>
+                <p>When you’re ready, we’ll discuss the next steps for getting started.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3>Request a free consultation</h3>
+            <p class="form-intro">Share your contact details and care interests. Fields marked <span class="required">*</span> are required.</p>
+            <form id="consultationForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="requester-name">Your name <span class="required">*</span></label>
+                  <input id="requester-name" name="requester-name" type="text" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email address <span class="required">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone number <span class="required">*</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="form-group">
+                  <label for="client-name">Client name, if different</label>
+                  <input id="client-name" name="client-name" type="text">
+                </div>
+                <div class="form-group">
+                  <label for="relationship">Your relationship to the client</label>
+                  <select id="relationship" name="relationship">
+                    <option value="">Choose one</option>
+                    <option>Self</option>
+                    <option>Son or daughter</option>
+                    <option>Spouse</option>
+                    <option>Family member</option>
+                    <option>Legal guardian</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="contact-method">Preferred contact method</label>
+                  <select id="contact-method" name="contact-method">
+                    <option value="">Choose one</option>
+                    <option>Phone</option>
+                    <option>Email</option>
+                    <option>Text message</option>
+                  </select>
+                </div>
+                <fieldset class="form-group full">
+                  <legend>Services you’re interested in</legend>
+                  <div class="choice-grid">
+                    <label class="choice"><input type="checkbox" name="services" value="Personal care">Personal care assistance</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Bathing assistance">Bathing assistance</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Medication support">Medication support</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Wellness checks">Health and welfare checks</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Companion care">Companion care</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Meal preparation">Meal preparation</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Housekeeping">Light housekeeping</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Transportation">Transportation</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Dementia care">Dementia care</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Respite care">Respite care</label>
+                    <label class="choice"><input type="checkbox" name="services" value="Other">Other</label>
+                  </div>
+                </fieldset>
+                <div class="form-group full">
+                  <label for="start-time">How soon are services needed?</label>
+                  <select id="start-time" name="start-time">
+                    <option value="">Choose one</option>
+                    <option>As soon as possible</option>
+                    <option>Within one week</option>
+                    <option>Within 30 days</option>
+                    <option>Just gathering information</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="message">Anything else you’d like us to know?</label>
+                  <textarea id="message" name="message" placeholder="Please do not include sensitive medical or financial information."></textarea>
+                </div>
+              </div>
+              <p class="privacy-note">This page is a front-end demo. Submitting will not send or store your information. Please call or email us directly to request a consultation.</p>
+              <button class="button button-dark submit-button" type="submit">Request free consultation</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Words from families</p>
+          <h2>What families say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>“Nuestra Pueblo Care treated my mother with kindness and respect. Their caregivers became part of our family.”</blockquote>
+          </figure>
+          <figure class="testimonial">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>“The wellness checks and medication assistance gave us peace of mind knowing Dad was safe every day.”</blockquote>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-area" id="contact">
+      <div class="container">
+        <p class="eyebrow">Here when you need us</p>
+        <h2>Proudly serving our community</h2>
+        <p>Contact us to learn whether our services are available in your area. Free consultations are available.</p>
+        <div class="contact-links">
+          <a href="tel:+15206456648">Call 520-645-6648</a>
+          <a href="mailto:pueblocare@protonmail.com">Email pueblocare@protonmail.com</a>
+        </div>
+        <a class="button button-dark" href="#consultation">Request a consultation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">Nuestra Pueblo Care</div>
+          <p>Your Community. Your Home. Your Care.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#why-us">Why choose us</a>
+          <a href="#consultation">Free consultation</a>
+          <a href="#contact">Contact</a>
+          <a href="tel:+15206456648">520-645-6648</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="currentYear"></span> Nuestra Pueblo Care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const consultationForm = document.getElementById("consultationForm");
+    const formStatus = document.getElementById("formStatus");
+
+    consultationForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      formStatus.textContent = "Your browser validated the form, but this demo does not send your information. Please call 520-645-6648 or email pueblocare@protonmail.com.";
+    });
+
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
